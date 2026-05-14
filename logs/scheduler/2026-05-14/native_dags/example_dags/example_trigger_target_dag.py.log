@@ -1,0 +1,315 @@
+[2026-05-14T06:32:45.679+0000] {processor.py:161} INFO - Started process (PID=90) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:32:45.681+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:32:45.684+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:32:45.683+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:32:45.692+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:32:45.708+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:32:45.708+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:32:45.725+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:32:45.724+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:32:45.765+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.090 seconds
+[2026-05-14T06:33:16.693+0000] {processor.py:161} INFO - Started process (PID=145) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:33:16.694+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:33:16.696+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:33:16.696+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:33:16.702+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:33:16.775+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:33:16.775+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:33:16.783+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:33:16.783+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:33:16.799+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.109 seconds
+[2026-05-14T06:33:47.409+0000] {processor.py:161} INFO - Started process (PID=200) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:33:47.410+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:33:47.412+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:33:47.411+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:33:47.417+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:33:47.431+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:33:47.430+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:33:47.439+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:33:47.439+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:33:47.455+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.048 seconds
+[2026-05-14T06:34:17.954+0000] {processor.py:161} INFO - Started process (PID=255) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:34:17.955+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:34:17.957+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:34:17.957+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:34:17.962+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:34:17.982+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:34:17.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:34:17.994+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:34:17.993+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:34:18.016+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.066 seconds
+[2026-05-14T06:34:48.882+0000] {processor.py:161} INFO - Started process (PID=310) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:34:48.884+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:34:48.886+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:34:48.885+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:34:48.893+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:34:48.914+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:34:48.914+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:34:48.926+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:34:48.925+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:34:48.942+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.063 seconds
+[2026-05-14T06:35:19.759+0000] {processor.py:161} INFO - Started process (PID=365) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:35:19.761+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:35:19.763+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:35:19.763+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:35:19.767+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:35:19.783+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:35:19.783+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:35:19.792+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:35:19.792+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:35:19.809+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.052 seconds
+[2026-05-14T06:35:50.498+0000] {processor.py:161} INFO - Started process (PID=420) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:35:50.499+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:35:50.502+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:35:50.501+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:35:50.507+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:35:50.527+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:35:50.527+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:35:50.538+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:35:50.538+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:35:50.559+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.065 seconds
+[2026-05-14T06:36:21.244+0000] {processor.py:161} INFO - Started process (PID=475) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:36:21.245+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:36:21.248+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:36:21.247+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:36:21.253+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:36:21.275+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:36:21.275+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:36:21.286+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:36:21.286+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:36:21.308+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.067 seconds
+[2026-05-14T06:36:51.483+0000] {processor.py:161} INFO - Started process (PID=530) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:36:51.484+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:36:51.487+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:36:51.487+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:36:51.492+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:36:51.508+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:36:51.507+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:36:51.518+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:36:51.518+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:36:51.536+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.056 seconds
+[2026-05-14T06:37:21.589+0000] {processor.py:161} INFO - Started process (PID=584) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:37:21.590+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:37:21.593+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:21.593+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:37:21.600+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:37:21.617+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:21.617+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:37:21.628+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:21.627+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:37:21.646+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.060 seconds
+[2026-05-14T06:37:51.684+0000] {processor.py:161} INFO - Started process (PID=641) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:37:51.685+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:37:51.687+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:51.687+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:37:51.692+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:37:51.706+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:51.706+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:37:51.716+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:51.715+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:37:51.737+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.056 seconds
+[2026-05-14T06:38:21.794+0000] {processor.py:161} INFO - Started process (PID=699) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:38:21.795+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:38:21.797+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:21.797+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:38:21.803+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:38:21.821+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:21.820+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:38:21.832+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:21.832+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:38:21.853+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.062 seconds
+[2026-05-14T06:38:51.989+0000] {processor.py:161} INFO - Started process (PID=756) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:38:51.991+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:38:51.995+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:51.994+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:38:52.002+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:38:52.033+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:52.032+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:38:52.060+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:52.060+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:38:52.102+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.117 seconds
+[2026-05-14T06:39:23.115+0000] {processor.py:161} INFO - Started process (PID=813) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:39:23.117+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:39:23.119+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:39:23.118+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:39:23.123+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:39:23.139+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:39:23.138+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:39:23.149+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:39:23.149+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:39:23.167+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.054 seconds
+[2026-05-14T06:43:00.216+0000] {processor.py:161} INFO - Started process (PID=168) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:43:00.218+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:43:00.220+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:00.219+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:43:00.226+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:43:00.290+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:00.290+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:43:00.298+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:00.297+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:43:00.313+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.100 seconds
+[2026-05-14T06:43:30.568+0000] {processor.py:161} INFO - Started process (PID=236) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:43:30.569+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:43:30.571+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:30.571+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:43:30.576+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:43:30.597+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:30.597+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:43:30.609+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:30.608+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:43:30.626+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.061 seconds
+[2026-05-14T06:44:02.086+0000] {processor.py:161} INFO - Started process (PID=304) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:44:02.087+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:44:02.089+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:02.089+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:44:02.095+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:44:02.113+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:02.113+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:44:02.123+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:02.123+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:44:02.148+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.065 seconds
+[2026-05-14T06:44:32.736+0000] {processor.py:161} INFO - Started process (PID=372) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:44:32.737+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:44:32.739+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:32.739+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:44:32.744+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:44:32.762+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:32.761+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:44:32.771+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:32.771+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:44:32.788+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.056 seconds
+[2026-05-14T06:45:03.798+0000] {processor.py:161} INFO - Started process (PID=440) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:45:03.800+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:45:03.802+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:03.801+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:45:03.807+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:45:03.826+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:03.826+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:45:03.837+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:03.837+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:45:03.856+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.060 seconds
+[2026-05-14T06:45:34.385+0000] {processor.py:161} INFO - Started process (PID=508) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:45:34.387+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:45:34.389+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:34.389+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:45:34.394+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:45:34.412+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:34.412+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:45:34.421+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:34.421+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:45:34.439+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.056 seconds
+[2026-05-14T06:46:04.927+0000] {processor.py:161} INFO - Started process (PID=576) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:46:04.928+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:46:04.929+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:04.929+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:46:04.935+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:46:04.950+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:04.950+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:46:04.959+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:04.959+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:46:04.976+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.053 seconds
+[2026-05-14T06:46:35.971+0000] {processor.py:161} INFO - Started process (PID=633) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:46:35.973+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:46:35.975+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:35.975+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:46:35.981+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:46:36.003+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:36.002+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:46:36.015+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:36.015+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:46:36.037+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.070 seconds
+[2026-05-14T06:47:06.172+0000] {processor.py:161} INFO - Started process (PID=699) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:47:06.174+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:47:06.176+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:06.176+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:47:06.182+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:47:06.199+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:06.199+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:47:06.209+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:06.209+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:47:06.228+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.059 seconds
+[2026-05-14T06:47:36.544+0000] {processor.py:161} INFO - Started process (PID=767) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:47:36.546+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:47:36.548+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:36.547+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:47:36.553+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:47:36.572+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:36.572+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:47:36.584+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:36.584+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:47:36.603+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.062 seconds
+[2026-05-14T06:48:06.861+0000] {processor.py:161} INFO - Started process (PID=835) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:48:06.862+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:48:06.864+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:06.864+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:48:06.869+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:48:06.887+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:06.887+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:48:06.897+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:06.897+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:48:06.919+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.061 seconds
+[2026-05-14T06:48:37.355+0000] {processor.py:161} INFO - Started process (PID=910) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:48:37.356+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:48:37.358+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:37.358+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:48:37.364+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:48:37.383+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:37.382+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:48:37.393+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:37.393+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:48:37.413+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.061 seconds
+[2026-05-14T06:49:07.460+0000] {processor.py:161} INFO - Started process (PID=977) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:49:07.462+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:49:07.464+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:07.463+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:49:07.469+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:49:07.486+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:07.486+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:49:07.498+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:07.497+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:49:07.520+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.063 seconds
+[2026-05-14T06:49:38.000+0000] {processor.py:161} INFO - Started process (PID=1059) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:49:38.001+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:49:38.003+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:38.003+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:49:38.009+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:49:38.025+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:38.025+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:49:38.035+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:38.034+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:49:38.053+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.057 seconds
+[2026-05-14T06:50:08.677+0000] {processor.py:161} INFO - Started process (PID=1127) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:50:08.679+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:50:08.680+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:08.680+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:50:08.685+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:50:08.702+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:08.702+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:50:08.712+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:08.712+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:50:08.728+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.053 seconds
+[2026-05-14T06:50:39.350+0000] {processor.py:161} INFO - Started process (PID=1195) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:50:39.352+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:50:39.354+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:39.354+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:50:39.359+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:50:39.377+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:39.377+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:50:39.387+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:39.387+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:50:39.407+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.060 seconds
+[2026-05-14T06:51:10.322+0000] {processor.py:161} INFO - Started process (PID=1263) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:51:10.324+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:51:10.326+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:10.326+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:51:10.331+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:51:10.347+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:10.347+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:51:10.357+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:10.357+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:51:10.378+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.059 seconds
+[2026-05-14T06:51:40.719+0000] {processor.py:161} INFO - Started process (PID=1331) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:51:40.721+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:51:40.723+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:40.723+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:51:40.728+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:51:40.745+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:40.745+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:51:40.756+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:40.756+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:51:40.778+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.062 seconds
+[2026-05-14T06:52:11.410+0000] {processor.py:161} INFO - Started process (PID=1412) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:52:11.412+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:52:11.414+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:11.414+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:52:11.419+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:52:11.439+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:11.438+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:52:11.451+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:11.451+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:52:11.477+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.069 seconds
+[2026-05-14T06:52:41.922+0000] {processor.py:161} INFO - Started process (PID=1480) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:52:41.924+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:52:41.926+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:41.925+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:52:41.932+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:52:41.952+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:41.951+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:52:41.964+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:41.964+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:52:41.988+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.069 seconds
+[2026-05-14T06:53:12.351+0000] {processor.py:161} INFO - Started process (PID=1548) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:53:12.353+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:53:12.355+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:12.355+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:53:12.361+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:53:12.379+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:12.379+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:53:12.391+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:12.390+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:53:12.413+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.065 seconds
+[2026-05-14T06:53:43.134+0000] {processor.py:161} INFO - Started process (PID=1616) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:53:43.136+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:53:43.138+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:43.138+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:53:43.143+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:53:43.165+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:43.164+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:53:43.177+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:43.177+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:53:43.200+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.069 seconds
+[2026-05-14T06:54:13.636+0000] {processor.py:161} INFO - Started process (PID=1684) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:54:13.637+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:54:13.639+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:13.639+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:54:13.645+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:54:13.664+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:13.663+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:54:13.674+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:13.674+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:54:13.694+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.062 seconds
+[2026-05-14T06:54:43.952+0000] {processor.py:161} INFO - Started process (PID=1752) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:54:43.953+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:54:43.955+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:43.955+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:54:43.962+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:54:43.982+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:43.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:54:43.994+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:43.994+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:54:44.016+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.067 seconds
+[2026-05-14T06:55:14.073+0000] {processor.py:161} INFO - Started process (PID=1819) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:55:14.075+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:55:14.076+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:14.076+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:55:14.082+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:55:14.099+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:14.098+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:55:14.109+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:14.108+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:55:14.126+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.056 seconds
+[2026-05-14T06:55:44.432+0000] {processor.py:161} INFO - Started process (PID=1887) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:55:44.434+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:55:44.436+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:44.435+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:55:44.440+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:55:44.456+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:44.456+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:55:44.465+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:44.465+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:55:44.482+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.053 seconds
+[2026-05-14T06:56:14.588+0000] {processor.py:161} INFO - Started process (PID=1955) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:56:14.589+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:56:14.591+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:14.591+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:56:14.596+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:56:14.612+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:14.611+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:56:14.621+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:14.621+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:56:14.636+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.052 seconds
+[2026-05-14T06:56:45.207+0000] {processor.py:161} INFO - Started process (PID=2023) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:56:45.209+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:56:45.210+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:45.210+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:56:45.215+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:56:45.234+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:45.234+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:56:45.243+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:45.243+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:56:45.257+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.053 seconds
+[2026-05-14T06:57:16.016+0000] {processor.py:161} INFO - Started process (PID=2091) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:57:16.017+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:57:16.019+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:16.019+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:57:16.027+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:57:16.052+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:16.051+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:57:16.069+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:16.069+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:57:16.115+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.103 seconds
+[2026-05-14T06:57:47.004+0000] {processor.py:161} INFO - Started process (PID=2148) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:57:47.005+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:57:47.007+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:47.007+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:57:47.013+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:57:47.030+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:47.030+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:57:47.040+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:47.040+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:57:47.057+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.057 seconds
+[2026-05-14T06:58:18.019+0000] {processor.py:161} INFO - Started process (PID=2216) to work on /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:58:18.022+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2026-05-14T06:58:18.025+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:58:18.025+0000] {dagbag.py:538} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:58:18.033+0000] {processor.py:840} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2026-05-14T06:58:18.058+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:58:18.058+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:58:18.072+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:58:18.071+0000] {dag.py:3823} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2026-05-14T06:58:18.095+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.080 seconds

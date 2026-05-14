@@ -1,0 +1,284 @@
+[2026-05-14T06:37:42.477+0000] {processor.py:161} INFO - Started process (PID=599) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:37:42.478+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:37:42.480+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:42.480+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:37:42.777+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:37:42.774+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/retrain_model_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/retrain_model_dag.py", line 4, in <module>
+    from sklearn.ensemble import RandomForestClassifier
+ModuleNotFoundError: No module named 'sklearn'
+[2026-05-14T06:37:42.780+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:37:42.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.325 seconds
+[2026-05-14T06:38:13.507+0000] {processor.py:161} INFO - Started process (PID=656) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:38:13.508+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:38:13.510+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:13.509+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:38:13.867+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:13.864+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/retrain_model_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/retrain_model_dag.py", line 4, in <module>
+    from sklearn.ensemble import RandomForestClassifier
+ModuleNotFoundError: No module named 'sklearn'
+[2026-05-14T06:38:13.868+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:38:13.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.389 seconds
+[2026-05-14T06:38:44.078+0000] {processor.py:161} INFO - Started process (PID=714) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:38:44.079+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:38:44.080+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:44.080+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:38:44.438+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:38:44.431+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/retrain_model_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/retrain_model_dag.py", line 4, in <module>
+    from sklearn.ensemble import RandomForestClassifier
+ModuleNotFoundError: No module named 'sklearn'
+[2026-05-14T06:38:44.441+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:38:44.458+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.383 seconds
+[2026-05-14T06:39:15.039+0000] {processor.py:161} INFO - Started process (PID=771) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:39:15.041+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:39:15.043+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:39:15.042+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:39:15.403+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:39:15.399+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/retrain_model_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/retrain_model_dag.py", line 4, in <module>
+    from sklearn.ensemble import RandomForestClassifier
+ModuleNotFoundError: No module named 'sklearn'
+[2026-05-14T06:39:15.404+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:39:15.419+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.382 seconds
+[2026-05-14T06:42:56.054+0000] {processor.py:161} INFO - Started process (PID=120) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:42:56.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:42:56.059+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:56.059+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:42:57.768+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:42:57.850+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:57.849+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:retrain_model_dag
+[2026-05-14T06:42:57.860+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:57.860+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:retrain_model_dag
+[2026-05-14T06:42:57.867+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:57.867+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:retrain_model_dag
+[2026-05-14T06:42:57.868+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:57.867+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:42:57.877+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:57.877+0000] {dag.py:3058} INFO - Creating ORM DAG for retrain_model_dag
+[2026-05-14T06:42:57.889+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:42:57.889+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-13 00:00:00+00:00, run_after=2026-05-14 00:00:00+00:00
+[2026-05-14T06:42:57.919+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 1.885 seconds
+[2026-05-14T06:43:27.968+0000] {processor.py:161} INFO - Started process (PID=195) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:43:27.969+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:43:27.971+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:27.971+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:43:29.131+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:43:29.145+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:29.144+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:43:29.161+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:29.160+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-13 00:00:00+00:00, run_after=2026-05-14 00:00:00+00:00
+[2026-05-14T06:43:29.178+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 1.213 seconds
+[2026-05-14T06:43:59.235+0000] {processor.py:161} INFO - Started process (PID=264) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:43:59.236+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:43:59.238+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:43:59.238+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:44:00.433+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:44:00.456+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:00.455+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:44:00.473+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:00.473+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-13 00:00:00+00:00, run_after=2026-05-14 00:00:00+00:00
+[2026-05-14T06:44:00.505+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 1.273 seconds
+[2026-05-14T06:44:30.898+0000] {processor.py:161} INFO - Started process (PID=336) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:44:30.900+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:44:30.902+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:30.902+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:44:31.697+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:44:31.715+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:31.714+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:44:31.735+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:44:31.735+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-13 00:00:00+00:00, run_after=2026-05-14 00:00:00+00:00
+[2026-05-14T06:44:31.755+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.860 seconds
+[2026-05-14T06:45:02.404+0000] {processor.py:161} INFO - Started process (PID=408) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:45:02.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:45:02.406+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:02.406+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:45:03.165+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:45:03.181+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:03.180+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:45:03.200+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:03.199+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-13 00:00:00+00:00, run_after=2026-05-14 00:00:00+00:00
+[2026-05-14T06:45:03.217+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.815 seconds
+[2026-05-14T06:45:33.294+0000] {processor.py:161} INFO - Started process (PID=483) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:45:33.296+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:45:33.297+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:33.297+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:45:34.021+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:45:34.037+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:34.037+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:45:34.057+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:45:34.057+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:45:34.076+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.784 seconds
+[2026-05-14T06:46:04.148+0000] {processor.py:161} INFO - Started process (PID=557) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:46:04.150+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:46:04.153+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:04.152+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:46:04.916+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:46:04.930+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:04.930+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:46:04.945+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:04.945+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:46:04.960+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.814 seconds
+[2026-05-14T06:46:35.693+0000] {processor.py:161} INFO - Started process (PID=629) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:46:35.695+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:46:35.697+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:35.696+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:46:36.475+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:46:36.491+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:36.491+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:46:36.510+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:46:36.509+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:46:36.526+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.836 seconds
+[2026-05-14T06:47:06.669+0000] {processor.py:161} INFO - Started process (PID=704) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:47:06.670+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:47:06.672+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:06.672+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:47:07.525+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:47:07.543+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:07.543+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:47:07.563+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:07.562+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:47:07.581+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.914 seconds
+[2026-05-14T06:47:38.058+0000] {processor.py:161} INFO - Started process (PID=781) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:47:38.059+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:47:38.061+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:38.061+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:47:38.939+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:47:38.953+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:38.952+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:47:38.969+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:47:38.969+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:47:38.988+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.933 seconds
+[2026-05-14T06:48:09.330+0000] {processor.py:161} INFO - Started process (PID=850) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:48:09.331+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:48:09.333+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:09.333+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:48:10.059+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:48:10.073+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:10.073+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:48:10.089+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:10.088+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:48:10.106+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.780 seconds
+[2026-05-14T06:48:40.356+0000] {processor.py:161} INFO - Started process (PID=924) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:48:40.357+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:48:40.359+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:40.359+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:48:41.299+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:48:41.340+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:41.340+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:48:41.370+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:48:41.369+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:48:41.392+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 1.039 seconds
+[2026-05-14T06:49:11.627+0000] {processor.py:161} INFO - Started process (PID=992) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:11.629+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:49:11.631+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:11.630+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:12.408+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:12.423+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:12.422+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:49:12.444+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:12.443+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:49:12.472+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.847 seconds
+[2026-05-14T06:49:23.569+0000] {processor.py:161} INFO - Started process (PID=1005) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:23.570+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:49:23.575+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:23.574+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:24.352+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:24.430+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:24.429+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:49:24.448+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:24.448+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:49:24.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.910 seconds
+[2026-05-14T06:49:54.661+0000] {processor.py:161} INFO - Started process (PID=1073) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:54.662+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:49:54.664+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:54.664+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:55.282+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:49:55.296+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:55.296+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:49:55.312+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:49:55.312+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:49:55.325+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.667 seconds
+[2026-05-14T06:50:25.632+0000] {processor.py:161} INFO - Started process (PID=1141) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:50:25.633+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:50:25.635+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:25.635+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:50:26.516+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:50:26.532+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:26.531+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:50:26.550+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:26.550+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:50:26.570+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.941 seconds
+[2026-05-14T06:50:57.119+0000] {processor.py:161} INFO - Started process (PID=1209) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:50:57.121+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:50:57.123+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:57.122+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:50:57.903+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:50:57.919+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:57.918+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:50:57.936+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:50:57.936+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:50:57.954+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.837 seconds
+[2026-05-14T06:51:28.237+0000] {processor.py:161} INFO - Started process (PID=1277) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:51:28.238+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:51:28.240+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:28.240+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:51:28.918+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:51:28.933+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:28.933+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:51:28.948+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:28.948+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:51:28.965+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.731 seconds
+[2026-05-14T06:51:59.417+0000] {processor.py:161} INFO - Started process (PID=1345) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:51:59.418+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:51:59.420+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:51:59.420+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:00.196+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:00.211+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:00.210+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:52:00.228+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:00.228+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:52:00.248+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.834 seconds
+[2026-05-14T06:52:03.743+0000] {processor.py:161} INFO - Started process (PID=1358) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:03.745+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:52:03.747+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:03.746+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:04.654+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:04.670+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:04.670+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:52:04.690+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:04.690+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:52:04.717+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.976 seconds
+[2026-05-14T06:52:34.820+0000] {processor.py:161} INFO - Started process (PID=1428) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:34.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:52:34.824+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:34.824+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:35.573+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:52:35.588+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:35.587+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:52:35.605+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:52:35.605+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:52:35.628+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.810 seconds
+[2026-05-14T06:53:06.227+0000] {processor.py:161} INFO - Started process (PID=1499) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:53:06.228+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:53:06.230+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:06.230+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:53:06.901+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:53:06.916+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:06.916+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:53:06.934+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:06.934+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:53:06.957+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.733 seconds
+[2026-05-14T06:53:37.580+0000] {processor.py:161} INFO - Started process (PID=1569) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:53:37.581+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:53:37.583+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:37.583+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:53:38.286+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:53:38.299+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:38.299+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:53:38.315+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:53:38.315+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:53:38.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.757 seconds
+[2026-05-14T06:54:08.594+0000] {processor.py:161} INFO - Started process (PID=1643) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:54:08.595+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:54:08.596+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:08.596+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:54:09.388+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:54:09.409+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:09.408+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:54:09.429+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:09.429+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:54:09.462+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.871 seconds
+[2026-05-14T06:54:39.652+0000] {processor.py:161} INFO - Started process (PID=1718) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:54:39.653+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:54:39.655+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:39.655+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:54:40.487+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:54:40.504+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:40.504+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:54:40.524+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:54:40.524+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:54:40.547+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.898 seconds
+[2026-05-14T06:55:10.883+0000] {processor.py:161} INFO - Started process (PID=1787) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:55:10.884+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:55:10.886+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:10.886+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:55:11.581+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:55:11.597+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:11.597+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:55:11.616+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:11.615+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:55:11.633+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.753 seconds
+[2026-05-14T06:55:41.729+0000] {processor.py:161} INFO - Started process (PID=1857) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:55:41.730+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:55:41.733+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:41.732+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:55:42.465+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:55:42.484+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:42.483+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:55:42.500+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:55:42.500+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:55:42.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.791 seconds
+[2026-05-14T06:56:13.289+0000] {processor.py:161} INFO - Started process (PID=1925) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:56:13.290+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:56:13.292+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:13.291+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:56:14.006+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:56:14.021+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:14.021+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:56:14.043+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:14.043+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:56:14.060+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.774 seconds
+[2026-05-14T06:56:44.298+0000] {processor.py:161} INFO - Started process (PID=2000) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:56:44.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:56:44.301+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:44.301+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:56:45.032+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:56:45.047+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:45.047+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:56:45.066+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:56:45.066+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:56:45.082+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.787 seconds
+[2026-05-14T06:57:15.225+0000] {processor.py:161} INFO - Started process (PID=2074) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:57:15.228+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:57:15.233+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:15.232+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:57:16.370+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:57:16.396+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:16.395+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:57:16.430+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:16.430+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:57:16.481+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 1.260 seconds
+[2026-05-14T06:57:46.903+0000] {processor.py:161} INFO - Started process (PID=2145) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:57:46.904+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:57:46.906+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:46.906+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:57:47.649+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:57:47.664+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:47.664+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:57:47.682+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:57:47.682+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:57:47.703+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 0.804 seconds
+[2026-05-14T06:58:17.881+0000] {processor.py:161} INFO - Started process (PID=2213) to work on /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:58:17.882+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/retrain_model_dag.py for tasks to queue
+[2026-05-14T06:58:17.884+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:58:17.884+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:58:19.230+0000] {processor.py:840} INFO - DAG(s) 'retrain_model_dag' retrieved from /opt/airflow/dags/retrain_model_dag.py
+[2026-05-14T06:58:19.251+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:58:19.251+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-14T06:58:19.273+0000] {logging_mixin.py:188} INFO - [2026-05-14T06:58:19.273+0000] {dag.py:3823} INFO - Setting next_dagrun for retrain_model_dag to 2026-05-14 00:00:00+00:00, run_after=2026-05-15 00:00:00+00:00
+[2026-05-14T06:58:19.297+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/retrain_model_dag.py took 1.419 seconds
